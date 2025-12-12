@@ -17,6 +17,7 @@ public class ExpressionEvaluator {
         
         // Add variables
         context.setVariables(variables);
+        context.addPropertyAccessor(new org.springframework.context.expression.MapAccessor());
         
         // Add functions via method registration
         try {

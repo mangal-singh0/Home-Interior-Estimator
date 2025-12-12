@@ -53,6 +53,11 @@ public class EstimateService {
             
             // Try to find recipe
             ProductRecipe recipe = recipeRepository.findByProductId(product.getId()).orElse(null);
+            if (recipe == null) {
+                log.warn("No recipe found for product: {}", product.getName());
+            } else {
+                log.info("Found recipe with {} items for product: {}", recipe.getItems().size(), product.getName());
+            }
             
             Estimate.EstimateLine line = calculateLine(project, product, recipe, selection);
             lines.add(line);
@@ -107,11 +112,15 @@ public class EstimateService {
                      double rawQty = 0.0;
                      if (item.getFormula() != null) {
                          try {
+                             log.info("Evaluating formula: '{}' with context: {}", item.getFormula(), context);
                              rawQty = evaluator.evaluate(item.getFormula(), context);
+                             log.info("Formula result: {}", rawQty);
                          } catch (Exception e) {
                              // Log error, treat as 0
-                             System.err.println("Formula Error: " + e.getMessage());
+                             log.error("Formula Error for '{}': ", item.getFormula(), e);
                          }
+                     } else {
+                        log.warn("Item formula is null");
                      }
                      
                      // Simply use rawQty as resolved quantity for now (Evaluation done per line item)

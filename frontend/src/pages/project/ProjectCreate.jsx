@@ -26,8 +26,21 @@ const ProjectCreate = () => {
         setIsLoading(true);
         try {
             // Structure the payload as backend expects
-            // Assuming backend accepts these fields directly or in a nested structure
-            await createProject(data);
+            const payload = {
+                name: data.name,
+                // clientName: data.clientName, // Todo: Add field
+                area: parseFloat(data.areaSqft),
+                rooms: parseInt(data.rooms),
+                factors: {
+                    painting: data.hasPainting ? 1.0 : 0.0,
+                    furniture: data.hasFurniture ? 1.0 : 0.0,
+                    paint_coverage: parseFloat(data.paintCoverage || 0),
+                    paint_coats: parseFloat(data.paintCoats || 0),
+                    project_type: data.projectType === 'residential' ? 1.0 : 2.0 // Example mapping
+                }
+            };
+
+            await createProject(payload);
             navigate('/projects');
         } catch (error) {
             console.error('Failed to create project', error);
