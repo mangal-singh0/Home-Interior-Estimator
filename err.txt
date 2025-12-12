@@ -1,0 +1,47 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.interior:estimator >-----------------------
+[INFO] Building Home Interior Estimator 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ estimator ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 0 resource
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ estimator ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 42 source files to C:\Users\91775\Downloads\kishan project\target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[12,44] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[33,19] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[25,1] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[9,44] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[27,19] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[22,1] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[INFO] 6 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.620 s
+[INFO] Finished at: 2025-12-12T14:51:06+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project estimator: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[12,44] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[33,19] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/modules/estimates/EstimateService.java:[25,1] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[9,44] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[27,19] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] /C:/Users/91775/Downloads/kishan project/src/main/java/com/interior/estimator/config/SeedDataLoader.java:[22,1] com.interior.estimator.modules.units.UnitRepository is not public in com.interior.estimator.modules.units; cannot be accessed from outside package
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
